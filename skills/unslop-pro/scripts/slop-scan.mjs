@@ -96,7 +96,7 @@ export const CHECKS = [
   { id: "glow", level: "block", what: "Colored glow around an element", fix: "Remove it. Show depth with a surface step or a small neutral shadow",
     decl: (p, v) => {
       if (!/^(box-shadow|text-shadow|filter)$/.test(p) || /\binset\b/.test(v)) return false;
-      return v.split(/,(?![^(]*\))/).some((part) => {
+      return v.split(/,(?![^(]{0,500}\))/).some((part) => {
         const lengths = (part.replace(/rgba?\([^)]*\)|#[0-9a-f]{3,8}|drop-shadow\(|\)/gi, " ").match(/(?:^|\s)-?[\d.]+(?:px)?(?=\s|$)/g) || []).map(parseFloat);
         return colorsIn(part).some(chromatic) && (lengths[2] || 0) >= 12;
       });
@@ -112,7 +112,7 @@ export const CHECKS = [
   { id: "heavy-shadow", level: "warn", what: "One heavy black shadow", fix: "Layer two or three soft shadows from one light direction, tinted toward the background",
     decl: (p, v) => {
       if (p !== "box-shadow" || /\binset\b|var\(/.test(v)) return false;
-      const layers = v.split(/,(?![^(]*\))/);
+      const layers = v.split(/,(?![^(]{0,500}\))/);
       if (layers.length !== 1) return false;
       const lengths = (layers[0].replace(/rgba?\([^)]*\)|#[0-9a-f]{3,8}/gi, " ").match(/(?:^|\s)-?[\d.]+(?:px)?(?=\s|$)/g) || []).map(parseFloat);
       const alpha = darkAlpha(layers[0]);
@@ -188,7 +188,8 @@ const lineAt = (text, index) => text.slice(0, index).split("\n").length;
 function* rulesOf(css, offsetLine = 0) {
   const dark = darkRanges(css);
   const clean = css.replace(/\/\*[\s\S]*?\*\//g, (c) => c.replace(/[^\n]/g, " "));
-  const re = /([^{}]+)\{([^{}]*)\}/g;
+  const lineOf = lineIndex(clean);
+  const re = /(?<![^{}])([^{}]+)\{([^{}]*)\}/g;
   let m;
   while ((m = re.exec(clean))) {
     const selector = m[1].trim().split("\n").pop().trim();
@@ -197,11 +198,11 @@ function* rulesOf(css, offsetLine = 0) {
     let cursor = 0;
     for (const part of m[2].split(";")) {
       const at = part.indexOf(":");
-      if (at > 0) decls.push({ prop: part.slice(0, at).trim().toLowerCase().replace(/^-webkit-/, ""), value: part.slice(at + 1).trim().replace(/\s*!important$/i, ""), line: offsetLine + lineAt(clean, bodyStart + cursor + part.search(/\S/)) });
+      if (at > 0) decls.push({ prop: part.slice(0, at).trim().toLowerCase().replace(/^-webkit-/, ""), value: part.slice(at + 1).trim().replace(/(?<!\s)\s*!important$/i, ""), line: offsetLine + lineOf(bodyStart + cursor + part.search(/\S/)) });
       cursor += part.length + 1;
     }
     const at = m.index;
-    yield { selector, body: m[2], decls, line: offsetLine + lineAt(clean, m.index + m[1].search(/\S/)), dark: dark.some(([from, to]) => at > from && at < to) || /\bdark\b/i.test(selector) };
+    yield { selector, body: m[2], decls, line: offsetLine + lineOf(m.index + m[1].search(/\S/)), dark: dark.some(([from, to]) => at > from && at < to) || /\bdark\b/i.test(selector) };
   }
 }
 
@@ -214,7 +215,7 @@ function styleBlocks(text, file) {
     for (const m of text.matchAll(/\b(styled(?:\.\w+|\([^)]*\))(?:\.attrs\([^`]*?\))?|css|createGlobalStyle)\s*`((?:[^`\\]|\\.)*)`/g)) {
       const body = m[2].replace(/\$\{(?:[^{}]|\{[^{}]*\})*\}/g, (x) => x.replace(/[^\n]/g, " "));
       const css = m[1] === "createGlobalStyle" ? body : `${m[1].replace(/[^\w-]/g, "_")} {${body}}`;
-      blocks.push({ css: css.replace(/([;{}\n]\s*)&/g, "$1 "), offset: lineAt(text, m.index + m[0].indexOf("`")) - 1 });
+      blocks.push({ css: css.replace(/([;{}]\s*|\n[^\S\n]*)&/g, "$1 "), offset: lineAt(text, m.index + m[0].indexOf("`")) - 1 });
     }
   }
   return blocks;
@@ -224,7 +225,7 @@ function styleBlocks(text, file) {
 const HAS = {
   reducedMotion: /prefers-reduced-motion|\bmotion-(?:reduce|safe):|useReducedMotion|<MotionConfig\b[^>]*reducedMotion/,
   colorScheme: /(?<!prefers-)color-scheme\s*:|name=["']color-scheme["']/,
-  active: /(?:^|[\s,{}])(?:button|a|\.btn|\[role=["']?button["']?\])[^{},]*:active\b/m,
+  active: /(?:^|[\s,{}])(?:button|a|\.btn|\[role=["']?button["']?\])[^{},]{0,300}:active\b/m,
 };
 const near = (a, b) => {
   const [x, y] = [hsl(a), hsl(b)], d = Math.abs(x.h - y.h);
@@ -416,7 +417,7 @@ function check(sources, { only = null, config = NO_CONFIG } = {}) {
 }
 function projectOf(sources) {
   const any = (re) => sources.some((x) => re.test(x.text));
-  const rules = sources.filter((x) => /--[\w-]+\s*:|<style\b/.test(x.text) || STYLE_ONLY.test(x.rel)).flatMap((x) => styleBlocks(x.text, x.rel).flatMap(({ css, offset }) => [...rulesOf(css, offset)]));
+  const rules = sources.filter((x) => /--[\w-]{1,200}\s*:|<style\b/.test(x.text) || STYLE_ONLY.test(x.rel)).flatMap((x) => styleBlocks(x.text, x.rel).flatMap(({ css, offset }) => [...rulesOf(css, offset)]));
   const vars = varsOf(rules);
   return { vars, page: pageColor(rules, vars), reducedMotion: any(HAS.reducedMotion), colorScheme: any(HAS.colorScheme), active: any(HAS.active) };
 }

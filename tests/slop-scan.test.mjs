@@ -213,3 +213,13 @@ test("slop-scan: --json survives a pipe past 64 KB", () => {
     fs.rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test("odd files and large stylesheets are read quickly", () => {
+  const files = { "a.css": ["a: ".repeat(40_000), "1,".repeat(60_000), "-".repeat(120_000), "x".repeat(120_000)], "a.html": ["[".repeat(120_000), "exec" + "\n".repeat(120_000)] };
+  const css = Array.from({ length: 20_000 }, (_, i) => `.c${i} { color: #112233; margin: ${i % 40}px 3px; }`).join("\n");
+  const start = Date.now();
+  for (const [file, texts] of Object.entries(files)) for (const text of texts) scanText(text, file);
+  scanText(css, "big.css");
+  assert.ok(Date.now() - start < 15_000, `${Date.now() - start} ms`);
+  assert.equal(scanText(`${css}\n.last { box-shadow: 0 0 40px rgba(124, 58, 237, 0.6); }`, "big.css").find((f) => f.check === "glow").line, 20_001);
+});

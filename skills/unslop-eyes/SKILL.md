@@ -1,7 +1,7 @@
 ---
 name: unslop-eyes
 description: Gives the agent the eyes of a designer on a UI. Opens a page, file or URL in a real browser at phone, tablet, laptop and desktop widths, measures what is actually rendered (contrast, overflow, tap targets, focus rings, spacing rhythm, edge alignment, visual hierarchy, type, glows, gradients, broken images, layout shift, script errors), saves screenshots with a numbered box on every finding plus squint, value and outline views, can press every control into a states contact sheet and stress the layout with long text and right to left, and diffs two screenshots. Use when the user asks to look at, see, check, screenshot, visually review or verify a page, says "does this look right", wants before and after proof, or before and after any UI change made by another skill.
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

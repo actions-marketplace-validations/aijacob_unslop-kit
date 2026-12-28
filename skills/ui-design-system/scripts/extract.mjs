@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // extract: inventories the design values a codebase actually uses.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies. Reads CSS, SCSS, HTML, PHP, JS/TS, JSX/TSX, Vue and Svelte.
 import fs from "node:fs";
 import path from "node:path";

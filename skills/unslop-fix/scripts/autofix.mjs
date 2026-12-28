@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // autofix: applies the small set of fixes that are safe to make without judgement.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies, no network. It shows what it would change and writes
 // nothing unless you pass --write. Every fix is idempotent: running it twice changes nothing more.
 // Everything that needs taste or facts (copy, color, layout, hierarchy) is left to the skills.

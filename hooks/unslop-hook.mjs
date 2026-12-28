@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // unslop-hook: runs the kit's scanners on their own while an agent edits UI.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies, no network. It reads the edited files and changes none of them.
 //
 //   post   after each Write or Edit: scans that one file for design tells and tells the agent

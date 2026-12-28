@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // headers: grades the security headers and cookie flags a URL returns.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies. Sends plain GET requests to the URL you give it and nothing else.
 // Run it only against sites you own or have permission to test.
 import fs from "node:fs";

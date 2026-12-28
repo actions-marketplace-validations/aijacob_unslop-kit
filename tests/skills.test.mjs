@@ -110,7 +110,7 @@ test("the README lists every skill", () => {
 
 test("one author, one copyright line", () => {
   for (const f of ["LICENSE", "LICENSE-CONTENT.md", "SECURITY.md", "README.md", "CHANGELOG.md"]) assert.ok(fs.existsSync(path.join(root, f)), `${f} missing`);
-  assert.ok(fs.readFileSync(path.join(root, "LICENSE"), "utf8").includes("Copyright (c) 2026 Athul Iyju Jacob"));
+  assert.ok(fs.readFileSync(path.join(root, "NOTICE"), "utf8").includes("Copyright 2026 Athul Iyju Jacob"));
   assert.equal(pkg.author, "Athul Iyju Jacob <https://athuliyjujacob.com/>");
   for (const name of skills) {
     const text = fs.readFileSync(path.join(skillsDir, name, "SKILL.md"), "utf8");

@@ -2,7 +2,7 @@
 name: unslop-seo
 description: Checks and fixes on-page SEO and readiness for AI search on a page, site or Elementor block, covering titles, descriptions, headings, links, image alt text, canonical and Open Graph tags, structured data, sitemaps, multilingual tags and answer-first content, with an HTML scanner. Use when the user asks for an SEO check, audit or fix, meta tags, schema markup, better ranking or visibility in AI answers, or when generated pages ship with a title of "Home", no description, several h1s, "click here" links or keyword-stuffed copy.
 allowed-tools: Bash(node "${CLAUDE_SKILL_DIR}/scripts/seo-scan.mjs" *)
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

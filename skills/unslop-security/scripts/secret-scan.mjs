@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // secret-scan: finds committed secrets and risky code patterns, with file and line.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies, no network. Secrets are masked in the output.
 // A finding is a prompt to review the line, not proof of a vulnerability.
 // Add "secret-scan:allow" on a line to skip it after you have reviewed it.

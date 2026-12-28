@@ -2,7 +2,7 @@
 name: unslop-copy
 description: Finds and rewrites the tells of AI-written copy in interfaces, landing pages, ads, emails, captions and posts, keeping every fact, price, date and keyword. Use when the user asks to unslop, humanize, tighten or de-AI copy, says text "sounds like ChatGPT", or when copy shows em dashes, "it's not X, it's Y", triads, hype words like elevate, unlock, seamless or supercharge, greeting headlines, emoji bullets, exclamation marks or unsourced claims.
 allowed-tools: Bash(node "${CLAUDE_SKILL_DIR}/scripts/copy-scan.mjs" *)
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

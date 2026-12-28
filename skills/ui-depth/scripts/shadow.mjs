@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // shadow: builds a set of layered, tinted shadows and edge highlights from the color they fall on.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Zero dependencies. Reads nothing, writes nothing, prints CSS custom properties.
 //
 // The model is one light above the screen. A raised surface catches it on its top edge

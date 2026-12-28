@@ -4,7 +4,7 @@
   "private": true,
   "description": "Skills that see, find and fix AI-looking UI and copy in light and dark themes, and check security, SEO and speed before it ships",
   "type": "module",
-  "license": "(MIT AND CC-BY-4.0)",
+  "license": "(Apache-2.0 AND CC-BY-4.0)",
   "author": "Athul Iyju Jacob <https://athuliyjujacob.com/>",
   "homepage": "https://github.com/aijacob/unslop-kit",
   "repository": {

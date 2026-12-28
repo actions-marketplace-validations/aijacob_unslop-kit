@@ -1,7 +1,7 @@
 ---
 name: unslop-fix
 description: Runs the whole see, fix and verify loop on a UI until it is clean. Looks at the rendered page, gathers every finding from the eyes and the scanners, applies the safe mechanical fixes automatically, hands each remaining finding to the skill that owns it, then looks again and repeats, with a checkpoint before every round and proof at the end. Use when the user says "fix everything", "fix it all", "make it pass", "clean this up end to end", "do the whole thing", or wants a page taken from broken or sloppy to shippable in one go.
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

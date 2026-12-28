@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // gate: runs every unslop-kit scanner that is installed next to this skill and gives one verdict.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies, no network. It reads files and changes nothing.
 import fs from "node:fs";
 import path from "node:path";

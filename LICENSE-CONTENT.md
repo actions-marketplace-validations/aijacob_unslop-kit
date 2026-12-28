@@ -6,4 +6,4 @@ The skill and reference texts in this repository (every `SKILL.md`, and every fi
 
 Attribution: **unslop-kit by Athul Iyju Jacob** (https://github.com/aijacob/unslop-kit). When you reuse or adapt these texts, give that credit, link to the license, and say what you changed.
 
-The code is under the MIT License in [LICENSE](LICENSE).
+The code is under the Apache License 2.0 in [LICENSE](LICENSE).

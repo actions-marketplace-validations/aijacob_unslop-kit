@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // contrast: WCAG 2.x contrast ratio between colors.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies.
 import fs from "node:fs";
 import { fileURLToPath } from "node:url";

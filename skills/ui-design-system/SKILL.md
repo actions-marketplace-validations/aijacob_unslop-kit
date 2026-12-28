@@ -1,7 +1,7 @@
 ---
 name: ui-design-system
 description: Extracts, cleans and writes down the design system a site or app actually uses (colors, type, spacing, radii, shadows, motion, components) from its code, a live page or a brand book, then delivers it as a DESIGN.md plus tokens in the project's format. Use when the user asks to create, document, audit or tidy a design system, style guide or tokens, to match new work to an existing site, or before an unslop pass on a project with no written palette or scale.
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

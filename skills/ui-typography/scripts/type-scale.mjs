@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // type-scale: builds a type scale with line heights, tracking and optional fluid clamp() sizes.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies, no network.
 import fs from "node:fs";
 import { fileURLToPath } from "node:url";

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // unslop-kit: runs the kit's scanners by name, from npx or a clone.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies, no network. It only picks the script and hands over the arguments.
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";

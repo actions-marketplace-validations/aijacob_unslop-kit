@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/aijacob/unslop-kit/actions/workflows/test.yml"><img src="https://github.com/aijacob/unslop-kit/actions/workflows/test.yml/badge.svg" alt="Test status"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-17201c" alt="Code license: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/code-Apache_2.0-17201c" alt="Code license: Apache 2.0"></a>
   <a href="LICENSE-CONTENT.md"><img src="https://img.shields.io/badge/texts-CC%20BY%204.0-17201c" alt="Text license: CC BY 4.0"></a>
   <img src="https://img.shields.io/badge/dependencies-0-17201c" alt="Zero dependencies">
 </p>
@@ -314,4 +314,10 @@ unslop-kit is written and maintained by Athul Iyju Jacob.
 
 ## License
 
-Code is [MIT](LICENSE). Skill and reference texts are [CC BY 4.0](LICENSE-CONTENT.md). Copyright 2026 Athul Iyju Jacob.
+Code is [Apache 2.0](LICENSE). Skill and reference texts are [CC BY 4.0](LICENSE-CONTENT.md). Copyright 2026 Athul Iyju Jacob.
+
+**Using unslop-kit in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/unslop-kit/blob/main/NOTICE) file with it, as the license asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with unslop-kit](https://img.shields.io/badge/made_with-unslop--kit-17201c)](https://github.com/aijacob/unslop-kit)
+```

@@ -1,7 +1,7 @@
 ---
 name: ui-typography
 description: Chooses and sets type for interfaces and pages, covering typeface choice and pairing, a type scale with line heights and tracking, fluid sizes, measure, hierarchy, numerals, font loading and multilingual text, with a type scale generator. Use when the user asks about fonts, typography, font pairing, a type scale, heading sizes, readability or text hierarchy, or when a UI has ten font sizes, weight 900 headings, tracked uppercase labels, cramped line height, lines that run the full width of the screen or text that jumps when the web font loads.
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // package-skills: zips each folder in skills/ into dist/<name>.skill, ready to upload to Claude,
 // and writes dist/SHA256SUMS.txt. The archives are byte-for-byte reproducible.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies (writes ZIP files with node:zlib).
 import fs from "node:fs";
 import path from "node:path";

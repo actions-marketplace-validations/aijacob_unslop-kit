@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // compare: pixel difference between two screenshots, with a picture of what changed.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Needs Playwright in the folder you run it from (it uses the browser to decode the images).
 // Reads the two files you name and writes one diff image. No network.
 import { createRequire } from "node:module";

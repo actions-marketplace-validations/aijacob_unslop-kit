@@ -2,7 +2,7 @@
 name: unslop-security
 description: Reviews and hardens the security of a website or web app the user owns, covering secrets, access control, sign-in, two-factor authentication, sessions, rate limiting, input handling, security headers, audit and IP logging, dependencies, privacy and WordPress hardening, with a secret and risky-code scanner and a header grader. Use when the user asks for a security check, audit or hardening, to add 2FA, rate limits, login protection, audit logs or IP logging, to secure a form, API, admin area or WordPress site, or before shipping generated code that handles accounts or personal data.
 allowed-tools: Bash(node "${CLAUDE_SKILL_DIR}/scripts/secret-scan.mjs" *)
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

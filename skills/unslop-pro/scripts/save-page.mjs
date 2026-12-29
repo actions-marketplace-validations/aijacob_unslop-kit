@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // save-page: saves a live page as one HTML file with its styles inlined, plus a screenshot,
 // so a page can be audited and redesigned when all you have is its address.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Needs Playwright in the folder you run it from:
 //   npm install -D playwright && npx playwright install chromium
 // It opens the one URL you give it. Use it on pages you own or may work on.

@@ -1,5 +1,5 @@
 // totp: a small reference implementation of time-based one-time passwords (RFC 6238).
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, node:crypto only. Tested against the RFC 6238 test vectors.
 // In production prefer a maintained library or your identity provider; use this to
 // understand what a correct one does: window, replay guard and constant-time compare.

@@ -2,7 +2,7 @@
 name: unslop-perf
 description: Finds and fixes what makes a page slow to load and slow to respond, covering images, fonts, render-blocking CSS and JavaScript, third-party scripts, layout shift, caching and Core Web Vitals, with a static HTML scanner. Use when the user asks to speed up a site, fix Core Web Vitals, LCP, CLS or INP, pass PageSpeed or Lighthouse, or when generated pages ship multi-megabyte hero images, five font families, a script tag per library, layout that jumps or animation libraries loaded for one fade.
 allowed-tools: Bash(node "${CLAUDE_SKILL_DIR}/scripts/perf-scan.mjs" *)
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

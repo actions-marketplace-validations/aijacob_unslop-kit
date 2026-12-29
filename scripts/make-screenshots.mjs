@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // make-screenshots: rebuilds the images in docs/screenshots from the demo pages and real scanner output.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Maintainer tool, not part of any skill. Needs Playwright in the folder you run it from:
 //   npm install -D playwright && npx playwright install chromium
 // Everything shown is produced by the scripts in this repository on the fictional demo in examples/.

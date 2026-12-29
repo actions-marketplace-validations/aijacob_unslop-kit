@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // seo-scan: on-page SEO checks for HTML files, with file and line.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies, no network. Full pages get document checks;
 // fragments such as Elementor blocks get content checks only.
 import fs from "node:fs";

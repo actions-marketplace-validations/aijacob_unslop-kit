@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // eyes: opens a page in a real browser, measures what is actually rendered, and saves
 // screenshots with numbered marks on every finding, so an agent can see the UI it is fixing.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Needs Playwright in the folder you run it from:
 //   npm install -D playwright && npx playwright install chromium
 // It loads the page you give it and nothing else, and it changes no files outside --out.

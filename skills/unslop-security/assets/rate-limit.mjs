@@ -1,5 +1,5 @@
 // rate-limit: a small sliding-window rate limiter to copy into a Node server.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies. It keeps counts in memory, which is right for one process.
 // With several processes or servers, keep the same logic and store the hits in Redis,
 // or limit at the proxy or CDN instead (see rate-limits.md).

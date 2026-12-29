@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // perf-scan: static checks for the usual causes of slow pages, with file and line.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies, no network. It reads HTML; it does not measure a live page.
 import fs from "node:fs";
 import path from "node:path";

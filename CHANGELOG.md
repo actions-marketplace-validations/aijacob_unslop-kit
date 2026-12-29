@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The license is now Apache 2.0 instead of MIT, with a NOTICE file that credits Athul Iyju Jacob. Versions already released stay under MIT.
+
 ## 1.3.0, 23 December 2026
 
 The scanner always runs, and it knows the newer look.

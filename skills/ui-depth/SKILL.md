@@ -1,7 +1,7 @@
 ---
 name: ui-depth
 description: Gives an interface believable depth from one light source, covering elevation levels, layered and tinted shadows, lit edges, recessed wells, pressed states, gloss and reflection, and when to use a border or a surface step instead, with a generator that prints matched shadow tokens for light and dark themes. Use when the user asks for natural or realistic shadows, lighting, reflection, depth, elevation, a less flat or less fake look, or when a UI has the same gray shadow under everything, heavy black drop shadows, colored glows, glass panels, shadows pointing in different directions or cards that look pasted on.
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

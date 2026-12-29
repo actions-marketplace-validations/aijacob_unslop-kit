@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // slop-scan: finds the visual tells of generated UI in CSS and markup, with file and line.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies, no network. It reads files and changes nothing.
 // A finding is a prompt to look, not a verdict. A brand may choose any of these on purpose:
 // add "unslop:allow" on the line, with a note saying who decided, and the line is skipped,

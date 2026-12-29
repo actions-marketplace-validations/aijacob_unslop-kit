@@ -1,7 +1,7 @@
 ---
 name: ui-color
 description: Builds and repairs color systems for interfaces, from one brand color to a full set of roles for light and dark themes, with a palette generator that works in OKLCH and proves every text and surface pairing for contrast. Use when the user asks for a color palette, color scheme, dark mode, theme, brand colors applied to a UI, accessible colors, or to fix a UI that is all purple gradients, has ten near-identical grays, unreadable gray text, color used with no meaning, or a dark theme that is just the light one inverted.
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

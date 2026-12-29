@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // preserve: records what a page does before a redesign, then proves the redesign kept it.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies, no network. It reads files and writes only the snapshot.
 //
 // A visual fix may change every class and color. It may not drop a link, rename a field,

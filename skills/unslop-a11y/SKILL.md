@@ -2,7 +2,7 @@
 name: unslop-a11y
 description: Runs an accessibility pass on a page, component, Elementor block or app screen against WCAG 2.2 AA and fixes what fails, with a bundled contrast checker. Use when the user asks for an accessibility audit or fix, a11y review, WCAG check, keyboard or screen reader support, contrast check, or when generated UI has low-contrast muted text, removed focus rings, div buttons, placeholder-only labels, tiny tap targets, missing alt text or motion with no reduced-motion fallback.
 allowed-tools: Bash(node "${CLAUDE_SKILL_DIR}/scripts/contrast.mjs" *)
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

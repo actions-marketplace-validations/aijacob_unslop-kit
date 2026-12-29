@@ -1,7 +1,7 @@
 ---
 name: unslop-responsive
 description: Checks and fixes how a page or app works from 360px phones to wide desktops, with a screenshot script that flags horizontal scroll, overflow, small tap targets and tiny text at each width. Use when the user asks for a responsive or mobile check or fix, says a site breaks on phones or tablets, or when generated UI shrinks desktop layouts, scrolls sideways, hides content behind hover, uses 100vh heroes that jump on mobile or keeps tiny text and targets on touch screens.
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

@@ -1,6 +1,6 @@
 // looks: the checks in slop-scan that need more than one line or one declaration.
 // Most of them find the newer generated look: calm, pale and tidy, and the same everywhere.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies, no network. It reads text it is given and changes nothing.
 
 // ---- color ----

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // copy-scan: lists the tells of AI-written copy with file and line.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies. A finding is a prompt to read the line, not a verdict.
 import fs from "node:fs";
 import path from "node:path";

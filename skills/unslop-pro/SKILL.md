@@ -2,7 +2,7 @@
 name: unslop-pro
 description: Finds and removes the look of generated UI from a page, app screen, Elementor block or live site, then rebuilds it so it belongs to its product. Starts with a zero-dependency scanner that has to run, adds a catalog of tells for what only eyes can see, agrees a short design intent with the user, and fixes in eight layers from structure to motion, or writes a fix list without touching code. Use when the user asks to unslop, polish, clean up, redesign or review a UI so it stops looking AI-generated, or when a screen shows purple gradients, glows, gradient text, emoji icons, identical icon cards, tracked uppercase labels, fake proof, pulsing elements or spacing with no system, and also when it is calm, pale and tidy but could belong to any product.
 allowed-tools: Bash(node "${CLAUDE_SKILL_DIR}/scripts/slop-scan.mjs" *)
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

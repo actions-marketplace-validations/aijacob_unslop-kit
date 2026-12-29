@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // palette: builds a role-based color system for light and dark themes from one brand color,
 // in OKLCH, and proves every text role against every surface before it prints anything.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Node 20+, no dependencies, no network.
 import fs from "node:fs";
 import { fileURLToPath } from "node:url";

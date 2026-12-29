@@ -2,7 +2,7 @@
 name: unslop-gate
 description: Runs the final check before work ships or is handed over, combining every installed unslop-kit scanner (design slop, AI copy tells, secrets and risky code, SEO, page speed) into one pass or fail verdict, then walks the checks no script can do. Use when the user asks "is this ready to ship", for a final review, pre-launch or pre-merge check, a quality gate or CI check, or at the end of any unslop-kit skill's work to prove its own output is clean.
 allowed-tools: Bash(node "${CLAUDE_SKILL_DIR}/scripts/gate.mjs" *)
-license: CC-BY-4.0 (texts) and MIT (scripts)
+license: CC-BY-4.0 (texts) and Apache 2.0 (scripts)
 metadata:
   author: Athul Iyju Jacob
   github: https://github.com/aijacob

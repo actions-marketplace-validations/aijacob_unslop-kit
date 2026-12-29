@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // shots: screenshots a page at several widths and reports layout problems per width.
-// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). MIT.
+// Part of unslop-kit by Athul Iyju Jacob (https://github.com/aijacob). Apache 2.0.
 // Needs Playwright in the project you run it from:
 //   npm install -D playwright && npx playwright install chromium
 import { createRequire } from "node:module";
